@@ -6,7 +6,7 @@
 [Wireframe]()
 
 ### Frontend
-Chapter 11 - Asynchronous Programming week6
+(Week 6) Chapter 11 - Asynchronous Programming
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
