@@ -10,6 +10,8 @@
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
+[Hoisting]()
+
 [Closure](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
 
 [Scope]()
