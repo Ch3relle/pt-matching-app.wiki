@@ -4,7 +4,11 @@
 [Wireframe]()
 
 ### Frontend
-Scope
+(Week 6) Chapter 11 - Asynchronous Programming
 
+[Context]()
+[Closure]()
+[Scope]()
+[]
 
 ### Backend
