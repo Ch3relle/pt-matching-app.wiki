@@ -6,7 +6,13 @@
 [Wireframe]()
 
 ### Frontend
-(Week 6) Chapter 11 - Asynchronous Programming
+Chapter 4 - Data Structures: Objects and Arrays
+
+Chapter 11 - Asynchronous Programming
+
+Chapter 13 - JavaScript And The Browser
+
+Chapter 14 - The Document Object Model
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
