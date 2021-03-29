@@ -22,7 +22,7 @@ Chapter 14 - The Document Object Model
 
 [Closure](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
 
-[Scope]()
+[Scope](https://github.com/Ch3relle/pt-matching-app/wiki/Scope)
 
 []
 
