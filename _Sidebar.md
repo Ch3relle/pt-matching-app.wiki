@@ -18,7 +18,7 @@ Chapter 14 - The Document Object Model
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
-[Hoisting]()
+[Hoisting](https://github.com/Ch3relle/pt-matching-app/wiki/Hoisting)
 
 [Closure](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
 
