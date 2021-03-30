@@ -21,11 +21,18 @@ Sass is een extensie van CSS wat het mogelijk maakt om dingen zoals variables, i
 
 
 
+***
+
 **Bronnen:**
 
 What is Sass? Your guide to this top CSS preprocessor | Creative Bloq
 [https://dmscncrouters.com/blog/why-you-need-a-post-processor-for-your-cnc-machine/](https://dmscncrouters.com/blog/why-you-need-a-post-processor-for-your-cnc-machine/)
 
-Syntaxis (informatica) - Wikipedia
-[https://nl.wikipedia.org/wiki/Syntaxis_(informatica)]
-(https://nl.wikipedia.org/wiki/Syntaxis_(informatica))
+Syntaxis (informatica) - Wikipedia:
+[https://nl.wikipedia.org/wiki/Syntaxis_(informatica)](https://nl.wikipedia.org/wiki/Syntaxis_(informatica))
+
+What Is Sass? - YouTube:
+[https://m.youtube.com/watch?v=UlOzbc219AM](https://m.youtube.com/watch?v=UlOzbc219AM)
+
+Learn Sass In 20 Minutes | Sass Crash Course - YouTube
+[https://www.youtube.com/watch?v=Zz6eOVaaelI](https://www.youtube.com/watch?v=Zz6eOVaaelI)
