@@ -1,5 +1,8 @@
 # #5 - Pre-processors and Post Processors
 
+* [Wat is Sass](#wat-is-sass)
+* [Wat doet Sass](#wat-doet-sass)
+
 ### Wat is Sass?
 
 Sass staat voor Syntactically awesome style sheets. Sass is een pre processor; een programma wat invoergegevens verwerkt en output produceert, waarnaar de output weer voor andere programma's gebruikt kan worden.
@@ -16,9 +19,12 @@ SCSS ligt tussen CSS en SASS, een combinatie van de 2.
 
 Sass is een extensie van CSS wat het mogelijk maakt om dingen zoals variables, inline imports, nested rules en nog veel meer. Daarnaast helpt om dingen georganiseerd te houden, is het eenvoudig te leren, herbruikbaar en heeft het een actieve en stabiele community.
 
+### Voorbeelden
 
 
+### Gekozen voor: Sass
 
+Hoewel 
 
 
 ***
