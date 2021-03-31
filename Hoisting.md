@@ -5,19 +5,21 @@ De term 'hoisting' vertaalt in het Nederlands naar het omhoog hijsen van iets. T
 - Een declaration met een value
 
 ```javascript  
-text here
+const dier = cat;
 ```
 
 - Een declaration zonder meteen een value
 
 ```javascript  
-text here
+const dier = ;
 ```
 
 - Een named function
 
 ```javascript  
-text here
+function cat() {
+
+}
 ```
 
 - Een anounymous fuction
@@ -29,7 +31,9 @@ text here
 - Een function met een declaration er in
 
 ```javascript  
-text here
+function() {
+ const dier;
+}
 ``` 
 
 Om dit te voorkomen is het besten om een declaration een function aan te wijzen. Anounymous function specifiek.
