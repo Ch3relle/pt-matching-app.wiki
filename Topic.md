@@ -2,6 +2,8 @@
 
 * [Wat is Sass](#wat-is-sass)
 * [Wat doet Sass](#wat-doet-sass)
+* [Voorbeelden](#voorbeelden)
+* [Gekozen voor: Sass](#gekozen-voor:-sass)
 
 ## Wat is Sass?
 
@@ -43,11 +45,17 @@ $control-color: pink;
 
 ### Mixins
 
+**Met Sass:**
 ```javascript  
 enter text
 ```
 
-### Gekozen voor: Sass
+**Met CSS:**
+```javascript  
+enter text
+```
+
+## Gekozen voor: Sass
 
 Hoewel 
 
