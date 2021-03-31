@@ -9,9 +9,28 @@ text here
 ```
 
 - Een declaration zonder meteen een value
+
+```javascript  
+text here
+```
+
 - Een named function
+
+```javascript  
+text here
+```
+
 - Een anounymous fuction
-- Een function met een declaration er in 
+
+```javascript  
+text here
+```
+
+- Een function met een declaration er in
+
+```javascript  
+text here
+``` 
 
 Om dit te voorkomen is het besten om een declaration een function aan te wijzen. Anounymous function specifiek.
 
