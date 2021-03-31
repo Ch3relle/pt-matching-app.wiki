@@ -7,9 +7,11 @@
 
 [Benchmark](https://github.com/Ch3relle/pt-matching-app/wiki/Benchmark)
 
-
+[Git strategy]()
 
 ### Frontend
+[Codeplan](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
+
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
 [Hoisting](https://github.com/Ch3relle/pt-matching-app/wiki/Hoisting)
