@@ -18,7 +18,7 @@
 
 [Hoisting](https://github.com/Ch3relle/pt-matching-app/wiki/Hoisting)
 
-[Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
+[Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closures)
 
 [Scope](https://github.com/Ch3relle/pt-matching-app/wiki/Scope)
 
