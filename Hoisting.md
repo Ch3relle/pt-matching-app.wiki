@@ -1,10 +1,13 @@
 # Hoisting
 
-De term 'hoisting' vertaalt in het Nederlands naar het omhoog hijsen van iets. Tijdens het programeren gaat het om het omhoog hijsen van bepaalde code, specifieke declarations (var, let & const) en functions. Wanneer je in een browser een pagina start dan worden declarations en functions als eerst ingeladen. De manier waarop je code schrijft kan bepalen hoe snel een pagina wordt geladen. Hoisting kan ervoor zorgen dat het laden van een pagina langzamer gaat.
-
-Door dit te doen:
+De term 'hoisting' vertaalt in het Nederlands naar het omhoog hijsen van iets. Tijdens het programmeren gaat het om het omhoog hijsen van bepaalde code, specifieke declarations (var, let & const) en functions. Wanneer je in een browser een pagina start dan worden declarations en functions als eerst ingeladen. De manier waarop je code schrijft kan bepalen hoe snel een pagina wordt geladen. Hoisting kan ervoor zorgen dat het laden van een pagina langzamer gaat en dit kan op verschillende manieren:
 
 - Een declaration met een value
+
+```javascript  
+text here
+```
+
 - Een declaration zonder meteen een value
 - Een named function
 - Een anounymous fuction
@@ -13,3 +16,15 @@ Door dit te doen:
 Om dit te voorkomen is het besten om een declaration een function aan te wijzen. Anounymous function specifiek.
 
 Normaal gesproken worden declerations en functions gehoist, ongeacht de positie. Maar door een declaration een function aan te wijzen wordt dat nu voorkomen; de pagina kan nu sneller laden.
+
+
+***
+
+
+### Bronnen:
+
+18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial - YouTube: [https://www.youtube.com/watch?v=ppMlvGMT2qE](https://www.youtube.com/watch?v=ppMlvGMT2qE)
+
+Hoisting in JavaScript 🔥(variables & functions) | Namaste JavaScript Ep. 3 - YouTube: [https://m.youtube.com/watch?v=Fnlnw8uY6jo](https://m.youtube.com/watch?v=Fnlnw8uY6jo)
+
+
