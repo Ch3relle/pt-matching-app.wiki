@@ -7,16 +7,18 @@
 
 [Benchmark](https://github.com/Ch3relle/pt-matching-app/wiki/Benchmark)
 
-[Git strategy]()
+[Git strategy](https://github.com/Ch3relle/pt-matching-app/wiki/Git-strategy)
 
 ### Frontend
+[Progressive Enhancement](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
+
 [Codeplan](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
 [Hoisting](https://github.com/Ch3relle/pt-matching-app/wiki/Hoisting)
 
-[Closure](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
+[Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closure)
 
 [Scope](https://github.com/Ch3relle/pt-matching-app/wiki/Scope)
 
