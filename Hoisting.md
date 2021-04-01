@@ -47,7 +47,7 @@ const dier = function() {
 }
 ``` 
 
-Normaal gesproken worden declerations en functions gehoist, ongeacht de positie. Maar door een declaration een function aan te wijzen wordt dat nu voorkomen; de pagina kan nu sneller laden.
+Normaal gesproken worden declerations en functions gehoist, ongeacht de positie. Maar door een declaration een function aan te wijzen wordt dat nu voorkomen; er wordt geen plek vrijgehouden voor de declaration, de pagina kan hierdoor nu sneller laden.
 
 
 ***
