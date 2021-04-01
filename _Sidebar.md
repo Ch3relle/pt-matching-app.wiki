@@ -1,7 +1,5 @@
 ### Project TECH
-[Job Stories](https://github.com/Ch3relle/pt-matching-app/wiki/Job-Stories)
-
-[Requirements list](https://github.com/Ch3relle/pt-matching-app/wiki/Requirements-list)
+[Concept | Job Story | Requirements list](https://github.com/Ch3relle/pt-matching-app/wiki/Concept-%7C-Job-Story-%7C-Requirements-list)
 
 [Wireframe](https://github.com/Ch3relle/pt-matching-app/wiki/Wireframe)
 
