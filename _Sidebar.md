@@ -14,13 +14,13 @@
 
 [](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
 
-[Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
-
 [Hoisting](https://github.com/Ch3relle/pt-matching-app/wiki/Hoisting)
 
-[Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closures)
-
 [Scope](https://github.com/Ch3relle/pt-matching-app/wiki/Scope)
+
+[Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
+
+[Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closures)
 
 ### Backend
 [Templating engines](https://github.com/Ch3relle/pt-matching-app/wiki/Templating-engines)
