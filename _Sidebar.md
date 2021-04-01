@@ -10,9 +10,9 @@
 [Git strategy](https://github.com/Ch3relle/pt-matching-app/wiki/Git-strategy)
 
 ### Frontend
-[Progressive Enhancement](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
+[](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
 
-[Codeplan](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
+[](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
 
 [Context](https://github.com/Ch3relle/pt-matching-app/wiki/Context)
 
