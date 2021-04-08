@@ -5,7 +5,7 @@
 
 [Benchmark](https://github.com/Ch3relle/pt-matching-app/wiki/Benchmark)
 
-[Git strategy](https://github.com/Ch3relle/pt-matching-app/wiki/Git-strategy)
+[](https://github.com/Ch3relle/pt-matching-app/wiki/Git-strategy)
 
 ### Frontend
 [Progressive Enhancement](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
