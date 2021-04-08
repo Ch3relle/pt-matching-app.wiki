@@ -16,8 +16,15 @@ Gebruikers krijgen op de homepage verschillende matches te zien met informatie o
 
 **5.** Wanneer ik een match krijg dan wil ik hier een notificatie voor krijgen zodat ik zo snel contact kan opnemen.
 
+Ik heb uiteindelijk voor Job Story #1 gekozen.
+
+***
+
+
 **Bron:**
 
 [Replacing The User Story With The Job Story | by Alan Klement | Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27)
 
 # Requirements list
+
+* De gebruiker heeft keuzen uit alle matches, ook wanneer deze niet bij hen in de smaak valt.
