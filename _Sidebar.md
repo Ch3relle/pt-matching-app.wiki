@@ -8,7 +8,7 @@
 [Git strategy](https://github.com/Ch3relle/pt-matching-app/wiki/Git-strategy)
 
 ### Frontend
-[](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
+[Progressive Enhancement](https://github.com/Ch3relle/pt-matching-app/wiki/Progressive-Enhancement)
 
 [](https://github.com/Ch3relle/pt-matching-app/wiki/Codeplan)
 
