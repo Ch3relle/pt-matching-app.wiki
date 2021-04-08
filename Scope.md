@@ -43,3 +43,11 @@ function test
 You can't acces an var in a function scope, only when accessing the function. When it comes to block scope it's a different story; the variable is accessible.
 
 [https://www.youtube.com/watch?v=aK_nuUAdr8E](https://www.youtube.com/watch?v=aK_nuUAdr8E)
+
+
+***
+
+
+**Bronnen:**
+
+[]()
