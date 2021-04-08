@@ -21,6 +21,6 @@
 [Closures](https://github.com/Ch3relle/pt-matching-app/wiki/Closures)
 
 ### Backend
-[Templating engines](https://github.com/Ch3relle/pt-matching-app/wiki/Templating-engines)
+[Templating engine](https://github.com/Ch3relle/pt-matching-app/wiki/Templating-engines)
 
 [Topic](https://github.com/Ch3relle/pt-matching-app/wiki/Topic)
